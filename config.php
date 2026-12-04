@@ -1,6 +1,7 @@
 <?php
 include 'films.php';
 include 'calculs.php';
+include 'nav.php';
 
 
 function formatDuree(int $minutes): string {
