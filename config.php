@@ -1,6 +1,8 @@
 <?php
 include 'films.php';
 include 'calculs.php';
+
+
 function formatDuree(int $minutes): string {
     $h = intdiv($minutes, 60);
     $m = $minutes % 60;
